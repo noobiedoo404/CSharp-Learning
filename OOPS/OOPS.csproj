@@ -5,6 +5,8 @@
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <!-- Practice files each have their own Main; this picks the one that runs -->
+    <StartupObject>OOPS.Program</StartupObject>
   </PropertyGroup>
 
 </Project>
