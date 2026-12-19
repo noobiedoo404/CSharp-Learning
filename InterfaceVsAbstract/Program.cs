@@ -23,10 +23,10 @@ namespace InterfaceVsAbstract
      *   Q2. Why is IRefundable an interface and not another abstract class?
      *   ans: If PaymentBase and IRefundable both are abstract, we wont be able to extend these two. irefundable is a feature not an identity.
      *   Q3. Can a class inherit two abstract classes? Implement two interfaces? Why does that matter here?
-     *   ans : no. multiple inheritance is not supported in c#, its achieved by interface. can't inherit two abstract classes as calling the base class will be confusing whose base method will be used. we can implement two interfaces. 
+     *   ans : no. multiple inheritance is not supported in c#, its achieved by interface. can't inherit two abstract classes as calling the base class *   will be confusing whose base method will be used. we can implement two interfaces. 
      *   Q4. Since C# 8, interfaces can have default method bodies. So what's still different?
      *       (think: fields/state, constructors, access modifiers)
-     *   ans : interfaces can't have fields, constructors, private methods or properties all are public and abstract by default
+     *   ans : interfaces can't have fields, constructors. private methods or properties all are public and abstract by default
      *   Q5. One-line rule of thumb you'd say in an interview.
      *   ans: "Use an abstract class when its an identity; use an interface when its an additional feature."
      */
@@ -111,7 +111,6 @@ namespace InterfaceVsAbstract
      *   can implement many interfaces but inherit only one class. Interfaces CAN declare properties
      *   (decimal Balance { get; }), and since C# 8 can have default, private and static members,
      *   but the implementing class provides any state.
-     *   Mistake I made: said "no properties, no private methods". Wrong since C# 8 / always.
      *
      * Q5. Rule of thumb:
      *   "Abstract class for 'is-a' with shared code and state; interface for 'can-do'
